@@ -10,4 +10,5 @@
 * **Savo profilio kūrimas** - galimybė kurti savo profilį iš pateikiamų elementų
 * **Savo duomenų įkėlimas** - galimybė įsikelti savo duomenis, vėliau juos susidėti į savo susikurtą profilį
 * **Savo profilio viešinimas** - su administratorių patvirtinimu turi būti galima viešinti savo sukurtą profilį, taip jis atsirastų kaip pasirinkimas kitiems portalo naudotojams
+* **Pokyčių stebėjimas** - naudotojas gali apsibrėžti jį dominančias teritorijas (poligonus), ir jiems nurodyti, kokio tipo objektai jį domina (pvz. istoriniai, maisto, turizmo ir pan.) ir kokie veiksmai jį domina (objekto pozicijos keitimas, atributų keitimas, komentarai, iliustracijos). Tada, jei atitinkamas objekto pokytis yra patvirtinamas (ir patenka į places profilio objektų sąrašą), naudotojas gauna apie tai informuojantį laišką.
 * **DI paieška** - laisvo teksto paieška, kuri užklausą verčia į sql, gautą atsakymą vėl verčia atgal į žmogišką tekstą su rastų taškų/objektų vaizdavimu žemėlapyje.
