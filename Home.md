@@ -1,1 +1,3 @@
-Welcome to the openmap.lt wiki!
+Jus sveikina openmap.lt wiki.
+
+[Mintys ir planai](Roadmap)
