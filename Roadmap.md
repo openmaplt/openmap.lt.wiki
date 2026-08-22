@@ -6,10 +6,10 @@
 * :white_check_mark: **Komentarai** - naudotojams reikia duoti teisę komentuoti objektus, kurių atributus jie peržiūri. Komentaras rišamas prie objekto+profilio. T.y. tas pats objektas gali turėti skirtingus komentarus skirtinguose profiliuose, tarkim Špunka vienus komentarus gali turėti kaip lankytina vieta „places“ profilyje, ir visai kitokius „craftbeer“ profilyje. Komentarai turi būti tvirtinami, t.y. parašius komentarą jis iš karto nerodomas viešai, o patenka į „laukimo“ režimą. Kai kurie naudotojai turės teisę „tvirtinti komentarus“, vienavertus jų komentarai patvirtinami automatiškai, kitavertus jie turi teisę atsidaryti nepatvritintų komentarų puslapį, kuriame būtų surašyti visi tvirtinimo laukiantys objektai-profiliai. Paspaudus bet kurį iš šių elementų tvirtintojas patenka į reikiamo profilio+objekto atributų sąrašą, kuriame rodomi senesni (jau patvirtinti) komentarai ir dar nepatvirtinti komentarai, prie kurių rodomi mygtukai „Tvirtinti“ ir „Ištrinti“.
 * :white_check_mark: **Nuotraukos** - naudotojams reikia duoti teisę įkelti nuotraukas. Jos irgi yra peržiūrimos ir tvirtinamos tokiu pačiu būdu, kaip ir komentarai.
 * **Kolekcionavimas** - galimybė place profilyje pažymėti, kokio tipo poi domina naudotoją, tada konkretų poi nurodyti kaip aplankytą/neįdomų, tada naudotojas gali ieškoti artimiausių jo kolekcionuojamų (ir dar neaplankytų) vietų.
-** [Dominančių poi klasių pažymėjimas](https://github.com/openmaplt/openmap.lt/issues/63)
-** POI būsenos keitimas tarp: neaplankytas, aplankytas, neįdomus
-** Places profilyje galimybė gauti sąrašą (ne žemėlapį) su nuo dabartinės pozicijos išrikiuotais neaplankytais objektais
-** Places profilyje galimybė rodyti tik neaplankytus objektus žemėlapyje
+  * :white_check_mark: [Dominančių poi klasių pažymėjimas](https://github.com/openmaplt/openmap.lt/issues/63)
+  * [POI būsenos keitimas](https://github.com/openmaplt/openmap.lt/issues/64) tarp: neaplankytas, aplankytas, neįdomus
+  * Places profilyje galimybė gauti sąrašą (ne žemėlapį) su nuo dabartinės pozicijos išrikiuotais neaplankytais objektais
+  * [Places profilyje galimybė rodyti tik neaplankytus objektus žemėlapyje](https://github.com/openmaplt/openmap.lt/issues/65)
 * **Vertinimas** - galimybė naudotojams vertinti kiekvieną objektą (parinkti kiek žvaigždučių jie duoda 1-5)
 * **Papildoma informacija** - prie objektų atitinkamą teisę turintys naudotojai gali pridėti savo tekstą/aprašymą. Tekstas yra **vienas** prie vieno objekto+profilio. Tekstas rašomas markdown'u.
 * **Profilių sąrašo konfigūravimas** - openmap.lt portale vis daugėja profilių. Ne visiems naudotojams visi profiliai yra įdomūs/naudingi, todėl reikia duoti teisę prisijungusiems naudotojams konfigūruoti, kurie profiliai rodomi profilių perjungimo valdiklyje (apačioje dešinėje). T.y. naudotojas gali konfigūracijoje „išjungti“ kai kuriuos profilius varnelės pagalba, vėliau juos gali vėl įjungti.
