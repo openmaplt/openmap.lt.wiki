@@ -10,10 +10,10 @@
   * :white_check_mark: POI būsenos keitimas tarp: neaplankytas, aplankytas, neįdomus
   * Places profilyje galimybė gauti sąrašą (ne žemėlapį) su nuo dabartinės pozicijos išrikiuotais neaplankytais objektais
   * :white_check_mark: Places profilyje galimybė rodyti tik neaplankytus objektus žemėlapyje
-* [Vertinimas](https://github.com/openmaplt/openmap.lt/issues/67) - galimybė naudotojams vertinti kiekvieną objektą (parinkti kiek žvaigždučių jie duoda 1-5)
-* [Papildoma informacija](https://github.com/openmaplt/openmap.lt/issues/68) - prie objektų atitinkamą teisę turintys naudotojai gali pridėti savo tekstą/aprašymą. Tekstas yra **vienas** prie vieno objekto+profilio. Tekstas rašomas markdown'u.
+* :white_check_mark: Vertinimas - galimybė naudotojams vertinti kiekvieną objektą (parinkti kiek žvaigždučių jie duoda 1-5)
+* :white_check_mark: Papildoma informacija - prie objektų atitinkamą teisę turintys naudotojai gali pridėti savo tekstą/aprašymą. Tekstas yra **vienas** prie vieno objekto+profilio. Tekstas rašomas markdown'u.
 * **Duoti galimybę naudotojui pateikti papildomą informaciją** - sistema galėtų pažiūrėti, kokių trūksta atributų, atsižvelgiant į objekto tipą: pavadinimo, darbo laiko, maisto, aukščio, amžiaus ir pan.
-* **Profilių sąrašo konfigūravimas** - openmap.lt portale vis daugėja profilių. Ne visiems naudotojams visi profiliai yra įdomūs/naudingi, todėl reikia duoti teisę prisijungusiems naudotojams konfigūruoti, kurie profiliai rodomi profilių perjungimo valdiklyje (apačioje dešinėje). T.y. naudotojas gali konfigūracijoje „išjungti“ kai kuriuos profilius varnelės pagalba, vėliau juos gali vėl įjungti.
+* [Profilių sąrašo konfigūravimas](https://github.com/openmaplt/openmap.lt/issues/78) - openmap.lt portale vis daugėja profilių. Ne visiems naudotojams visi profiliai yra įdomūs/naudingi, todėl reikia duoti teisę prisijungusiems naudotojams konfigūruoti, kurie profiliai rodomi profilių perjungimo valdiklyje (apačioje dešinėje). T.y. naudotojas gali konfigūracijoje „išjungti“ kai kuriuos profilius varnelės pagalba, vėliau juos gali vėl įjungti.
 * **Savo profilio kūrimas** - galimybė kurti savo profilį iš pateikiamų elementų
 * **Savo duomenų įkėlimas** - galimybė įsikelti savo duomenis, vėliau juos susidėti į savo susikurtą profilį
 * **Savo profilio viešinimas** - su administratorių patvirtinimu turi būti galima viešinti savo sukurtą profilį, taip jis atsirastų kaip pasirinkimas kitiems portalo naudotojams
